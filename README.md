@@ -1,18 +1,18 @@
-# 🛠️ Python Automation Tools
+# Python Automation Tools
 
 Colección de herramientas Python para automatizar tareas cotidianas, organizar archivos y mejorar la productividad desde la terminal.
 
-## 📚 Índice
+## Índice
 
-- [Herramientas incluidas](#-herramientas-incluidas)
-- [Requisitos](#-requisitos)
-- [Instalación y configuración](#-instalación-y-configuración)
-- [Menú central](#-menú-central)
-- [Uso directo](#-uso-directo)
-- [Dependencias](#-dependencias)
-- [Seguridad](#-seguridad)
+- [Herramientas incluidas](#herramientas-incluidas)
+- [Requisitos](#requisitos)
+- [Instalación y configuración](#instalación-y-configuración)
+- [Menú central](#menú-central)
+- [Uso directo](#uso-directo)
+- [Dependencias](#dependencias)
+- [Seguridad](#seguridad)
 
-## 🧰 Herramientas incluidas
+## Herramientas incluidas
 
 1. **Generador QR** — Crea códigos QR a partir de texto o URLs y los exporta como PNG.
 2. **Organizador de archivos** — Clasifica archivos automáticamente en carpetas según su extensión.
@@ -25,13 +25,13 @@ Colección de herramientas Python para automatizar tareas cotidianas, organizar 
 
 Todas las herramientas ofrecen una interfaz de línea de comandos con `argparse` y un modo interactivo como alternativa.
 
-## ✅ Requisitos
+## Requisitos
 
 - Python 3.10 o superior recomendado.
 - `pip` disponible en el sistema.
 - Tkinter para el organizador gráfico, normalmente incluido con Python.
 
-## 🚀 Instalación y configuración
+## Instalación y configuración
 
 Clona el repositorio y entra en la carpeta del proyecto:
 
@@ -66,7 +66,7 @@ El generador QR requiere además:
 pip install qrcode
 ```
 
-## 🧭 Menú central
+## Menú central
 
 El archivo `main.py` ofrece un punto de entrada único para todas las utilidades:
 
@@ -76,7 +76,7 @@ python main.py
 
 El menú permanece activo hasta seleccionar Salir. Al elegir una herramienta, se inicia su propio flujo interactivo. También es posible ejecutar cada script directamente.
 
-## ⌨️ Uso directo
+## Uso directo
 
 **Generador de contraseñas**
 ```bash
@@ -122,10 +122,10 @@ python pdf_toolkit.py texto documento.pdf contenido.txt
 
 **Generador QR**
 ```bash
-python qr-generator-cli/generador_qr.py "https://ejemplo.com"
+python qr-generator-cli/generador_qr.py "[https://ejemplo.com](https://ejemplo.com)"
 ```
 
-## 📦 Dependencias
+## Dependencias
 
 | Paquete | Uso |
 | --- | --- |
@@ -136,7 +136,7 @@ python qr-generator-cli/generador_qr.py "https://ejemplo.com"
 
 El resto del proyecto utiliza exclusivamente la biblioteca estándar de Python.
 
-## 🔒 Seguridad
+## Seguridad
 
 - Las contraseñas se generan mediante `secrets`, diseñado para valores criptográficamente seguros.
 - El renombrador muestra una previsualización y solicita confirmación antes de aplicar cambios.
