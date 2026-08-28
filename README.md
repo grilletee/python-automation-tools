@@ -36,7 +36,7 @@ Todas las herramientas ofrecen una interfaz de línea de comandos con `argparse`
 Clona el repositorio y entra en la carpeta del proyecto:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone <https://github.com/grilletee/python-automation-tools>
 cd python-automation-tools
 ```
 
