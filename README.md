@@ -22,6 +22,8 @@ Colección de herramientas Python para automatizar tareas cotidianas, organizar 
 6. **Optimizador de imágenes** — Comprime imágenes por lotes y permite convertirlas a WebP.
 7. **Generador de contraseñas seguras** — Crea contraseñas con `secrets`, calcula su entropía y ofrece copia al portapapeles.
 8. **Navaja suiza para PDFs** — Une, divide y extrae texto de documentos PDF.
+9. **Descargador universal de vídeo y audio** — Descarga vídeos y extrae audio en formato MP3 mediante `yt-dlp`.
+10. **Gestor de copias de seguridad** — Comprime directorios en ZIP o TAR.GZ, añade marcas de tiempo y elimina copias antiguas automáticamente.
 
 Todas las herramientas ofrecen una interfaz de línea de comandos con `argparse` y un modo interactivo como alternativa.
 
@@ -30,13 +32,14 @@ Todas las herramientas ofrecen una interfaz de línea de comandos con `argparse`
 - Python 3.10 o superior recomendado.
 - `pip` disponible en el sistema.
 - Tkinter para el organizador gráfico, normalmente incluido con Python.
+- FFmpeg para convertir audio a MP3 y combinar pistas de vídeo y audio con `yt-dlp`.
 
 ## Instalación y configuración
 
 Clona el repositorio y entra en la carpeta del proyecto:
 
 ```bash
-git clone <https://github.com/grilletee/python-automation-tools>
+git clone [https://github.com/grilletee/python-automation-tools](https://github.com/grilletee/python-automation-tools)
 cd python-automation-tools
 ```
 
@@ -57,14 +60,10 @@ source venv/bin/activate
 Instala las dependencias principales:
 
 ```bash
-pip install Pillow pyperclip pypdf
+pip install Pillow pyperclip pypdf yt-dlp qrcode
 ```
 
-El generador QR requiere además:
-
-```bash
-pip install qrcode
-```
+Para la conversión de audio a MP3 y la combinación de vídeo y audio de alta calidad, instala también **FFmpeg** desde su sitio oficial o mediante el gestor de paquetes de tu sistema.
 
 ## Menú central
 
@@ -125,6 +124,30 @@ python pdf_toolkit.py texto documento.pdf contenido.txt
 python qr-generator-cli/generador_qr.py "[https://ejemplo.com](https://ejemplo.com)"
 ```
 
+**Descargador de vídeo y audio**
+
+Descargar vídeo:
+```bash
+python video_downloader.py "[https://ejemplo.com/video](https://ejemplo.com/video)" --modo video --destino ./descargas
+```
+
+Extraer audio en MP3:
+```bash
+python video_downloader.py "[https://ejemplo.com/video](https://ejemplo.com/video)" --modo audio --destino ./musica
+```
+
+**Gestor de copias de seguridad**
+
+Crear una copia ZIP conservando respaldos durante 7 días:
+```bash
+python backup_manager.py ./proyectos ./backups --formato zip --dias 7
+```
+
+Crear una copia TAR.GZ conservando respaldos durante 30 días:
+```bash
+python backup_manager.py ./documentos ./backups --formato tar.gz --dias 30
+```
+
 ## Dependencias
 
 | Paquete | Uso |
@@ -133,8 +156,9 @@ python qr-generator-cli/generador_qr.py "[https://ejemplo.com](https://ejemplo.c
 | `Pillow` | Compresión y conversión de imágenes |
 | `pyperclip` | Copia de contraseñas al portapapeles |
 | `pypdf` | Manipulación y lectura de archivos PDF |
+| `yt-dlp` | Descarga de vídeo y audio |
 
-El resto del proyecto utiliza exclusivamente la biblioteca estándar de Python.
+El gestor de copias de seguridad y los demás scripts utilizan exclusivamente la biblioteca estándar de Python.
 
 ## Seguridad
 
@@ -142,4 +166,7 @@ El resto del proyecto utiliza exclusivamente la biblioteca estándar de Python.
 - El renombrador muestra una previsualización y solicita confirmación antes de aplicar cambios.
 - El buscador de duplicados conserva el archivo más antiguo como original.
 - La cuarentena evita sobrescribir archivos existentes.
+- El gestor de copias de seguridad utiliza nombres con marca de tiempo para evitar colisiones habituales.
+- La rotación elimina automáticamente las copias que superan el periodo de retención configurado.
 - Los scripts capturan errores habituales de rutas, permisos y archivos dañados.
+- No introduzcas credenciales ni datos sensibles en URLs o nombres de archivo.
