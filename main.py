@@ -17,6 +17,8 @@ TOOLS: tuple[tuple[str, str, str], ...] = (
     ("Optimizador de imágenes", "image_optimizer.py", "image_optimizer"),
     ("Generador de contraseñas seguras", "password_generator.py", "password_generator"),
     ("Navaja suiza para PDFs", "pdf_toolkit.py", "pdf_toolkit"),
+    ("Descargador universal de vídeo y audio", "video_downloader.py", "yt_dlp"),
+    ("Gestor de copias de seguridad", "backup_manager.py", "backup_manager"),
 )
 
 
