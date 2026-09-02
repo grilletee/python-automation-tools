@@ -158,7 +158,7 @@ python backup_manager.py ./documentos ./backups --formato tar.gz --dias 30
 | `pypdf` | Manipulación y lectura de archivos PDF |
 | `yt-dlp` | Descarga de vídeo y audio |
 
-El gestor de copias de seguridad y los demás scripts utilizan exclusivamente la biblioteca estándar de Python.
+El gestor de copias de seguridad y los demás scripts utilizan solamente la biblioteca estándar de Python.
 
 ## Seguridad
 
