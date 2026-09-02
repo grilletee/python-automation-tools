@@ -30,7 +30,7 @@ Todas las herramientas ofrecen una interfaz de línea de comandos con `argparse`
 ## Requisitos
 
 - Python 3.10 o superior recomendado.
-- `pip` disponible en el sistema.
+- `pip` instalado en el sistema.
 - Tkinter para el organizador gráfico, normalmente incluido con Python.
 - FFmpeg para convertir audio a MP3 y combinar pistas de vídeo y audio con `yt-dlp`.
 
