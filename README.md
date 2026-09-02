@@ -143,7 +143,7 @@ Crear una copia ZIP conservando respaldos durante 7 días:
 python backup_manager.py ./proyectos ./backups --formato zip --dias 7
 ```
 
-Crear una copia TAR.GZ conservando respaldos durante 30 días:
+Crear una copia TAR.GZ conservando backups durante 30 días:
 ```bash
 python backup_manager.py ./documentos ./backups --formato tar.gz --dias 30
 ```
