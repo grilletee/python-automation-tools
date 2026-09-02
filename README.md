@@ -138,7 +138,7 @@ python video_downloader.py "[https://ejemplo.com/video](https://ejemplo.com/vide
 
 **Gestor de copias de seguridad**
 
-Crear una copia ZIP conservando respaldos durante 7 días:
+Crear una copia ZIP conservando backups durante 7 días:
 ```bash
 python backup_manager.py ./proyectos ./backups --formato zip --dias 7
 ```
